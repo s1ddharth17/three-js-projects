@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { OrbitControls } from "jsm/controls/OrbitControls.js";
-import getStarfield from "./src/getStarfield.js";
-import {getFresnelMat} from "./src/getFresnelMat.js";
+import getStarfield from "../src/getStarfield.js";
+import {getFresnelMat} from "../src/getFresnelMat.js";
 const w = window.innerWidth;
 const h = window.innerHeight;
 const scene = new THREE.Scene();
@@ -19,8 +19,8 @@ const detail = 4;
 const loader = new THREE.TextureLoader();
 const geometry = new THREE.IcosahedronGeometry(1, 12);
 const material = new THREE.MeshStandardMaterial({
- map: loader.load("../threejs-earth-update-2024/textures/earth-map-5k.jpg")
-});
+ map: loader.load("../threejs-earth-update-2024/textures/earth-daymap-4k.jpg"),
+});+
 const earthMesh = new THREE.Mesh(geometry, material);
 earthGroup.add(earthMesh);
 
